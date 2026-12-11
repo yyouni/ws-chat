@@ -1,0 +1,3 @@
+asyncpg==0.31.0
+fastapi==0.135.3
+uvicorn[standard]==0.42.0
